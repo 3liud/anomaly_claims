@@ -1,0 +1,24 @@
+# Core
+pandas
+numpy
+pyarrow
+duckdb
+
+# dbt local (DuckDB) — keep the major.minor aligned
+dbt-core~=1.8
+dbt-duckdb~=1.8
+
+# Modeling
+scikit-learn
+joblib
+
+# Optional: Autoencoder (CPU only); torchvision/torchaudio not needed here
+torch>=2.4
+
+# App / viz
+dash
+plotly
+
+# Utils
+pydantic
+click
